@@ -195,7 +195,7 @@ locals {
 
 module "service" {
   source  = "snowplow-devops/service-vmss/azurerm"
-  version = "0.2.2"
+  version = "0.2.3"
 
   user_supplied_script = local.user_data
   name                 = var.name
