@@ -27,7 +27,7 @@ data "azurerm_resource_group" "rg" {
 
 module "telemetry" {
   source  = "snowplow-devops/telemetry/snowplow"
-  version = "0.6.4"
+  version = "0.6.5"
 
   count = var.telemetry_enabled ? 1 : 0
 
